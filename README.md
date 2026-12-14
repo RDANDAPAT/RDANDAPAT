@@ -61,8 +61,6 @@ I build web apps and the APIs behind them, from the database schema to the Nginx
 
 <img src="https://streak-stats.demolab.com/?user=RDANDAPAT&hide_border=true&background=0d0f14&ring=ff2d20&fire=ff2d20&currStreakLabel=ff2d20&sideLabels=d7dae0&currStreakNum=ffffff&sideNums=ffffff&dates=6b7385&stroke=232937" alt="GitHub streak" width="100%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RDANDAPAT&hide_border=true&bg_color=0d0f14&color=d7dae0&line=ff2d20&point=54c5f8&area=true&area_color=ff2d20" alt="Contribution graph" width="100%">
-
 <sub>Built with PHP-grade stubbornness and a lot of `php artisan optimize`.</sub>
 
 </div>
